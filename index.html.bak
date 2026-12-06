@@ -344,8 +344,8 @@ html[dir="rtl"] .btn .arr,html[dir="rtl"] .flinks .arr{display:inline-block;tran
       btn:"عربي",btnLabel:"Switch to Arabic"
     },
     ar:{
-      title:"UniOps | معمن لطفي",
-      desc:"UniOps — فكرة منصة SaaS موحّدة تجمع DevOps وDevSecOps وFinOps وMLOps في مكان واحد. من تطوير معمن لطفي.",
+      title:"UniOps | مؤمن لطفي",
+      desc:"UniOps — فكرة منصة SaaS موحّدة تجمع DevOps وDevSecOps وFinOps وMLOps في مكان واحد. من تطوير مؤمن لطفي.",
       skip:"انتقل إلى المحتوى",
       nav_uniops:"UniOps",nav_domains:"المجالات",nav_digilians:"ديجيليانز",nav_contact:"تواصل",
       eyebrow:"منصة هندسية موحّدة",
@@ -375,8 +375,8 @@ html[dir="rtl"] .btn .arr,html[dir="rtl"] .flinks .arr{display:inline-block;tran
       k5_t:"ريادة الأعمال وعقلية البيزنس",k5_d:"فهم طريقة التفكير التجاري واحتياجات السوق.",
       k6_t:"من الفكرة إلى المنتج",k6_d:"تحويل الأفكار التقنية إلى منتجات عملية ذات قيمة حقيقية.",
       s3_quote:"شجّعتني التجربة على التفكير ليس فقط كمهندس ينفّذ حلولًا تقنية، بل كبانٍ يفكر بعقلية المنتج ويركّز على حلول مفيدة ومستدامة.",
-      name:"معمن لطفي",place:"القاهرة، مصر",email:"البريد",
-      copy:"معمن لطفي. موقع شخصي.",
+      name:"مؤمن لطفي",place:"القاهرة، مصر",email:"البريد",
+      copy:"مؤمن لطفي. موقع شخصي.",
       btn:"EN",btnLabel:"التبديل إلى الإنجليزية"
     }
   };
