@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="UniOps — a unified SaaS platform concept bringing DevOps, DevSecOps, FinOps and MLOps together. By Moamen Lotfy.">
+<meta name="description" content="UniOps — a unified SaaS platform concept bringing DevOps, DevSecOps, FinOps and Machine Learning Insights together. By Moamen Lotfy.">
 <title>UniOps | Moamen Lotfy</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -37,6 +37,10 @@ a{color:inherit;text-decoration:none}
 .navlinks a:hover{color:var(--indigo)}
 .lang{border:1px solid var(--line);background:var(--surface);color:var(--text);font:inherit;font-size:.85rem;font-weight:600;padding:7px 14px;border-radius:999px;cursor:pointer;transition:all .2s;box-shadow:var(--shadow)}
 .lang:hover{border-color:var(--indigo);color:var(--indigo)}
+
+/* Notice strip */
+.strip{background:var(--tint);border-bottom:1px solid #dfe4ff;text-align:center;padding:11px 16px}
+.strip p{margin:0;font-weight:700;font-size:.92rem;color:var(--indigo-d)}
 
 /* Hero */
 .hero{display:grid;grid-template-columns:1.1fr .9fr;gap:56px;align-items:center;padding:84px 0 72px}
@@ -74,18 +78,17 @@ section{padding:72px 0}
 html[lang="ar"] .kicker{letter-spacing:0;font-size:.9rem}
 h2.title{font-size:clamp(1.9rem,3.6vw,2.7rem);line-height:1.2;letter-spacing:-.02em;margin:10px 0 14px;font-weight:800;max-width:760px}
 html[lang="ar"] h2.title{letter-spacing:0;line-height:1.4}
-.intro{color:var(--muted);font-size:1.06rem;max-width:760px;margin:0}
 .band{background:var(--surface);border-block:1px solid var(--line)}
 
-.pillars{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:40px}
+.prose{margin-top:26px;background:var(--bg);border:1px solid var(--line);border-radius:var(--r);padding:30px 32px;border-inline-start:4px solid var(--indigo)}
+.prose p{margin:0;color:#2b3252;font-size:1.08rem;max-width:880px}
+
+.pillars{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:26px}
 .pillar{background:var(--soft);border-radius:var(--r);padding:24px;border:1px solid var(--line)}
 .pillar h3{margin:0 0 6px;font-size:1.02rem}
 .pillar p{margin:0;color:var(--muted);font-size:.95rem}
 
-.domains{display:grid;grid-template-columns:repeat(6,1fr);gap:18px;margin-top:44px}
-.domain{grid-column:span 2}
-.domain:nth-child(4){grid-column:2 / span 2}
-.domain:nth-child(5){grid-column:4 / span 2}
+.domains{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:40px}
 .card{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:26px;box-shadow:var(--shadow);transition:transform .25s,box-shadow .25s,border-color .25s}
 .card:hover{transform:translateY(-4px);box-shadow:var(--shadow-h);border-color:#cfd6fa}
 .icon{width:46px;height:46px;border-radius:14px;background:var(--tint);color:var(--indigo);display:grid;place-items:center;margin-bottom:18px;border:1px solid #dfe4ff}
@@ -95,8 +98,8 @@ html[lang="ar"] h2.title{letter-spacing:0;line-height:1.4}
 .note{margin-top:28px;color:var(--muted);font-size:.92rem;display:flex;gap:10px;align-items:flex-start}
 .note::before{content:"";flex:none;width:8px;height:8px;border-radius:50%;background:var(--indigo);margin-top:.7em}
 
-.skills{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:44px}
-.quote{margin-top:30px;background:linear-gradient(120deg,var(--tint),#f4f7ff);border:1px solid #dfe4ff;border-radius:var(--r);padding:28px 30px;color:#2b3252;font-size:1.06rem;border-inline-start:4px solid var(--indigo)}
+.skills{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:30px}
+.skills .card{background:var(--bg)}
 
 /* Footer */
 footer{border-top:1px solid var(--line);padding:44px 0 56px;background:var(--surface)}
@@ -122,14 +125,12 @@ html[dir="rtl"] .btn .arr,html[dir="rtl"] .flinks .arr{display:inline-block;tran
   .hub{max-width:520px}
   .pillars,.skills{grid-template-columns:repeat(2,1fr)}
   .domains{grid-template-columns:repeat(2,1fr)}
-  .domain,.domain:nth-child(4),.domain:nth-child(5){grid-column:auto}
-  .domain:nth-child(5){grid-column:1 / -1}
 }
 @media(max-width:640px){
   .navlinks{display:none}
   section{padding:52px 0}
   .pillars,.skills,.domains{grid-template-columns:1fr}
-  .domain:nth-child(5){grid-column:auto}
+  .prose{padding:22px 20px}
   .actions .btn{flex:1 1 100%;justify-content:center}
   .foot{flex-direction:column;align-items:flex-start}
 }
@@ -158,13 +159,15 @@ html[dir="rtl"] .btn .arr,html[dir="rtl"] .flinks .arr{display:inline-block;tran
 </div>
 </header>
 
+<div class="strip"><p data-i18n="strip">This page is only a description of the project and of my personal experience in Digilians.</p></div>
+
 <main id="top">
 <div class="wrap">
 <div class="hero">
   <div class="reveal">
     <span class="eyebrow"><i></i><span data-i18n="eyebrow">Unified Engineering Platform</span></span>
     <h1><span>UniOps</span></h1>
-    <p class="lead" data-i18n="lead">A SaaS platform concept that brings DevOps, DevSecOps, FinOps and MLOps together in one environment.</p>
+    <p class="lead" data-i18n="lead">A SaaS platform concept that brings DevOps, DevSecOps, FinOps and Machine Learning Insights together in one environment.</p>
     <div class="actions">
       <a class="btn primary" href="#overview"><span data-i18n="cta1">Explore the platform</span> <span class="arr">→</span></a>
       <a class="btn ghost" href="#digilians" data-i18n="cta2">Digilians experience</a>
@@ -181,19 +184,17 @@ html[dir="rtl"] .btn .arr,html[dir="rtl"] .flinks .arr{display:inline-block;tran
       <circle class="ring" cx="200" cy="200" r="140"/>
       <g>
         <line class="spoke" x1="200" y1="200" x2="200" y2="60"/>
-        <line class="spoke" x1="200" y1="200" x2="333.1" y2="156.7"/>
-        <line class="spoke" x1="200" y1="200" x2="282.3" y2="313.3"/>
-        <line class="spoke" x1="200" y1="200" x2="117.7" y2="313.3"/>
-        <line class="spoke" x1="200" y1="200" x2="66.9" y2="156.7"/>
+        <line class="spoke" x1="200" y1="200" x2="340" y2="200"/>
+        <line class="spoke" x1="200" y1="200" x2="200" y2="340"/>
+        <line class="spoke" x1="200" y1="200" x2="60" y2="200"/>
       </g>
       <circle class="halo" cx="200" cy="200" r="54"/>
       <circle class="core" cx="200" cy="200" r="54"/>
       <text class="core-t" x="200" y="201" text-anchor="middle" dominant-baseline="central">UniOps</text>
       <g class="node"><rect x="152" y="43" width="96" height="34" rx="17"/><text x="200" y="60">DevOps</text></g>
-      <g class="node"><rect x="279" y="140" width="108" height="34" rx="17"/><text x="333" y="157">DevSecOps</text></g>
-      <g class="node"><rect x="236" y="296" width="92" height="34" rx="17"/><text x="282" y="313">FinOps</text></g>
-      <g class="node"><rect x="72" y="296" width="92" height="34" rx="17"/><text x="118" y="313">MLOps</text></g>
-      <g class="node"><rect x="13" y="140" width="108" height="34" rx="17"/><text x="67" y="157">ML Insights</text></g>
+      <g class="node"><rect x="286" y="183" width="108" height="34" rx="17"/><text x="340" y="200">DevSecOps</text></g>
+      <g class="node"><rect x="154" y="323" width="92" height="34" rx="17"/><text x="200" y="340">FinOps</text></g>
+      <g class="node"><rect x="6" y="183" width="108" height="34" rx="17"/><text x="60" y="200">ML Insights</text></g>
     </svg>
   </div>
 </div>
@@ -205,7 +206,9 @@ html[dir="rtl"] .btn .arr,html[dir="rtl"] .flinks .arr{display:inline-block;tran
   <div class="reveal">
     <span class="kicker" data-i18n="s1_kicker">Project overview</span>
     <h2 class="title" data-i18n="s1_title">One platform for the engineering disciplines that usually live apart.</h2>
-    <p class="intro" data-i18n="s1_intro">UniOps is a SaaS platform concept bringing multiple engineering disciplines together in one environment: delivery and infrastructure automation, security integration, cloud cost visibility, and model lifecycle workflows with data-driven insights.</p>
+  </div>
+  <div class="prose reveal">
+    <p data-i18n="s1_p">UniOps is a SaaS platform concept that brings multiple engineering disciplines together in one environment: DevOps for delivery and infrastructure automation, DevSecOps for security integration, FinOps for cloud cost visibility and optimization, and Machine Learning Insights for model lifecycle workflows and data-driven insights. The idea is for these domains to live together in one unified platform instead of being handled separately.</p>
   </div>
   <div class="pillars">
     <div class="pillar reveal"><h3 data-i18n="p1_t">Vision</h3><p data-i18n="p1_d">A single, coherent environment where engineering, security, cost and machine learning workflows meet.</p></div>
@@ -219,29 +222,24 @@ html[dir="rtl"] .btn .arr,html[dir="rtl"] .flinks .arr{display:inline-block;tran
 <div class="wrap">
   <div class="reveal">
     <span class="kicker" data-i18n="s2_kicker">The ecosystem</span>
-    <h2 class="title" data-i18n="s2_title">Five domains, one ecosystem.</h2>
-    <p class="intro" data-i18n="s2_intro">Each domain keeps its own focus, while UniOps connects them in a unified platform.</p>
+    <h2 class="title" data-i18n="s2_title">Four domains, one ecosystem.</h2>
   </div>
   <div class="domains">
-    <article class="card domain reveal">
+    <article class="card reveal">
       <div class="icon"><svg viewBox="0 0 24 24"><path d="M17 3l4 4-4 4"/><path d="M3 11V9a2 2 0 0 1 2-2h16"/><path d="M7 21l-4-4 4-4"/><path d="M21 13v2a2 2 0 0 1-2 2H3"/></svg></div>
       <h3>DevOps</h3><p data-i18n="d1">Delivery and infrastructure automation.</p>
     </article>
-    <article class="card domain reveal">
+    <article class="card reveal">
       <div class="icon"><svg viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 4.5-3.2 8-8 9-4.8-1-8-4.5-8-9V6l8-3z"/><path d="M9 12l2 2 4-4"/></svg></div>
       <h3>DevSecOps</h3><p data-i18n="d2">Security integrated throughout the delivery lifecycle.</p>
     </article>
-    <article class="card domain reveal">
+    <article class="card reveal">
       <div class="icon"><svg viewBox="0 0 24 24"><path d="M3 17l6-6 4 4 8-8"/><path d="M15 7h6v6"/></svg></div>
       <h3>FinOps</h3><p data-i18n="d3">Cloud cost visibility and optimization.</p>
     </article>
-    <article class="card domain reveal">
-      <div class="icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M18.4 5.6l-2.1 2.1M7.7 16.3l-2.1 2.1"/></svg></div>
-      <h3>MLOps</h3><p data-i18n="d4">Model lifecycle workflows.</p>
-    </article>
-    <article class="card domain reveal">
+    <article class="card reveal">
       <div class="icon"><svg viewBox="0 0 24 24"><path d="M9 18h6"/><path d="M10 22h4"/><path d="M12 2a7 7 0 0 0-4 12.7c.6.5 1 1.3 1 2.1V17h6v-.2c0-.8.4-1.6 1-2.1A7 7 0 0 0 12 2z"/></svg></div>
-      <h3>Machine Learning Insights</h3><p data-i18n="d5">Data-driven insights.</p>
+      <h3>Machine Learning Insights</h3><p data-i18n="d4">Model lifecycle workflows and data-driven insights.</p>
     </article>
   </div>
   <p class="note reveal" data-i18n="note">Product direction and scope are presented as an evolving project.</p>
@@ -254,12 +252,14 @@ html[dir="rtl"] .btn .arr,html[dir="rtl"] .flinks .arr{display:inline-block;tran
   <div class="reveal">
     <span class="kicker" data-i18n="s3_kicker">Learning experience</span>
     <h2 class="title" data-i18n="s3_title">Digilians — Digital Egypt Pioneers Initiative</h2>
-    <p class="intro" data-i18n="s3_intro">My participation in the Digilians program contributed to my professional and personal development beyond technical learning.</p>
+  </div>
+  <div class="prose reveal">
+    <p data-i18n="s3_p">The Digilians scholarship contributed significantly to developing my character on both the professional and personal levels. My benefit was not limited to the technical side; it extended to gaining teamwork skills, effective communication, critical thinking and problem-solving. It also reinforced the concepts of Entrepreneurship and a Business Mindset, and my understanding of how to turn technical ideas into products and projects that are applicable and able to grow, alongside developing planning and decision-making skills and an understanding of market needs. This experience helped me move from simply thinking as an engineer who implements technical solutions to thinking as an entrepreneur who seeks to build products that deliver real value and meet market needs.</p>
   </div>
   <div class="skills">
     <article class="card reveal">
       <div class="icon"><svg viewBox="0 0 24 24"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/></svg></div>
-      <h3 data-i18n="k1_t">Communication</h3><p data-i18n="k1_d">Expressing technical ideas clearly to different audiences.</p>
+      <h3 data-i18n="k1_t">Effective communication</h3><p data-i18n="k1_d">Expressing technical ideas clearly to different audiences.</p>
     </article>
     <article class="card reveal">
       <div class="icon"><svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><circle cx="17" cy="9" r="2.5"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6"/><path d="M15 14.2c.6-.2 1.3-.2 2-.2 2.2 0 4 1.8 4 4"/></svg></div>
@@ -275,14 +275,13 @@ html[dir="rtl"] .btn .arr,html[dir="rtl"] .flinks .arr{display:inline-block;tran
     </article>
     <article class="card reveal">
       <div class="icon"><svg viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V5a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v2"/><path d="M3 13h18"/></svg></div>
-      <h3 data-i18n="k5_t">Entrepreneurship and business mindset</h3><p data-i18n="k5_d">Understanding business thinking and market needs.</p>
+      <h3 data-i18n="k5_t">Entrepreneurship and business mindset</h3><p data-i18n="k5_d">Understanding business thinking, planning, decision-making and market needs.</p>
     </article>
     <article class="card reveal">
       <div class="icon"><svg viewBox="0 0 24 24"><path d="M4 15c-1 3-1 5-1 5s2 0 5-1"/><path d="M9 15l-3-3c1-4 5-8 13-9 0 8-5 12-9 12z"/><circle cx="15" cy="9" r="1.5"/></svg></div>
-      <h3 data-i18n="k6_t">From idea to product</h3><p data-i18n="k6_d">Turning technical ideas into practical products that deliver real value.</p>
+      <h3 data-i18n="k6_t">From idea to product</h3><p data-i18n="k6_d">Turning technical ideas into products that can be applied and can grow.</p>
     </article>
   </div>
-  <p class="quote reveal" data-i18n="s3_quote">It encouraged me to think not only as an engineer implementing technical solutions, but also as a product-minded builder focused on creating useful, sustainable solutions.</p>
 </div>
 </section>
 </main>
@@ -309,72 +308,68 @@ html[dir="rtl"] .btn .arr,html[dir="rtl"] .flinks .arr{display:inline-block;tran
   var T={
     en:{
       title:"UniOps | Moamen Lotfy",
-      desc:"UniOps — a unified SaaS platform concept bringing DevOps, DevSecOps, FinOps and MLOps together. By Moamen Lotfy.",
+      desc:"UniOps — a unified SaaS platform concept bringing DevOps, DevSecOps, FinOps and Machine Learning Insights together. By Moamen Lotfy.",
       skip:"Skip to content",
       nav_uniops:"UniOps",nav_domains:"Domains",nav_digilians:"Digilians",nav_contact:"Contact",
+      strip:"This page is only a description of the project and of my personal experience in Digilians.",
       eyebrow:"Unified Engineering Platform",
-      lead:"A SaaS platform concept that brings DevOps, DevSecOps, FinOps and MLOps together in one environment.",
+      lead:"A SaaS platform concept that brings DevOps, DevSecOps, FinOps and Machine Learning Insights together in one environment.",
       cta1:"Explore the platform",cta2:"Digilians experience",
       s1_kicker:"Project overview",
       s1_title:"One platform for the engineering disciplines that usually live apart.",
-      s1_intro:"UniOps is a SaaS platform concept bringing multiple engineering disciplines together in one environment: delivery and infrastructure automation, security integration, cloud cost visibility, and model lifecycle workflows with data-driven insights.",
+      s1_p:"UniOps is a SaaS platform concept that brings multiple engineering disciplines together in one environment: DevOps for delivery and infrastructure automation, DevSecOps for security integration, FinOps for cloud cost visibility and optimization, and Machine Learning Insights for model lifecycle workflows and data-driven insights. The idea is for these domains to live together in one unified platform instead of being handled separately.",
       p1_t:"Vision",p1_d:"A single, coherent environment where engineering, security, cost and machine learning workflows meet.",
       p2_t:"Purpose",p2_d:"To reduce the distance between disciplines that are normally handled separately.",
       p3_t:"Value",p3_d:"Shared context across domains, so teams can see how delivery, security, cost and models affect one another.",
-      s2_kicker:"The ecosystem",s2_title:"Five domains, one ecosystem.",
-      s2_intro:"Each domain keeps its own focus, while UniOps connects them in a unified platform.",
+      s2_kicker:"The ecosystem",s2_title:"Four domains, one ecosystem.",
       d1:"Delivery and infrastructure automation.",
       d2:"Security integrated throughout the delivery lifecycle.",
       d3:"Cloud cost visibility and optimization.",
-      d4:"Model lifecycle workflows.",
-      d5:"Data-driven insights.",
+      d4:"Model lifecycle workflows and data-driven insights.",
       note:"Product direction and scope are presented as an evolving project.",
       s3_kicker:"Learning experience",
       s3_title:"Digilians — Digital Egypt Pioneers Initiative",
-      s3_intro:"My participation in the Digilians program contributed to my professional and personal development beyond technical learning.",
-      k1_t:"Communication",k1_d:"Expressing technical ideas clearly to different audiences.",
+      s3_p:"The Digilians scholarship contributed significantly to developing my character on both the professional and personal levels. My benefit was not limited to the technical side; it extended to gaining teamwork skills, effective communication, critical thinking and problem-solving. It also reinforced the concepts of Entrepreneurship and a Business Mindset, and my understanding of how to turn technical ideas into products and projects that are applicable and able to grow, alongside developing planning and decision-making skills and an understanding of market needs. This experience helped me move from simply thinking as an engineer who implements technical solutions to thinking as an entrepreneur who seeks to build products that deliver real value and meet market needs.",
+      k1_t:"Effective communication",k1_d:"Expressing technical ideas clearly to different audiences.",
       k2_t:"Teamwork and collaboration",k2_d:"Working with others toward shared goals.",
       k3_t:"Critical thinking",k3_d:"Questioning assumptions and evaluating options before deciding.",
       k4_t:"Problem-solving",k4_d:"Breaking down challenges and working toward practical solutions.",
-      k5_t:"Entrepreneurship and business mindset",k5_d:"Understanding business thinking and market needs.",
-      k6_t:"From idea to product",k6_d:"Turning technical ideas into practical products that deliver real value.",
-      s3_quote:"It encouraged me to think not only as an engineer implementing technical solutions, but also as a product-minded builder focused on creating useful, sustainable solutions.",
+      k5_t:"Entrepreneurship and business mindset",k5_d:"Understanding business thinking, planning, decision-making and market needs.",
+      k6_t:"From idea to product",k6_d:"Turning technical ideas into products that can be applied and can grow.",
       name:"Moamen Lotfy",place:"Cairo, Egypt",email:"Email",
       copy:"Moamen Lotfy. Built as a personal portfolio.",
       btn:"عربي",btnLabel:"Switch to Arabic"
     },
     ar:{
       title:"UniOps | معمن لطفي",
-      desc:"UniOps — فكرة منصة SaaS موحّدة تجمع DevOps وDevSecOps وFinOps وMLOps في مكان واحد. من تطوير معمن لطفي.",
+      desc:"UniOps — فكرة منصة SaaS موحّدة تجمع DevOps وDevSecOps وFinOps وMachine Learning Insights في مكان واحد. من تطوير معمن لطفي.",
       skip:"انتقل إلى المحتوى",
       nav_uniops:"UniOps",nav_domains:"المجالات",nav_digilians:"ديجيليانز",nav_contact:"تواصل",
+      strip:"هذه الصفحة وصف فقط للمشروع ولتجربتي الشخصية في ديجيليانز.",
       eyebrow:"منصة هندسية موحّدة",
-      lead:"فكرة منصة SaaS تجمع DevOps وDevSecOps وFinOps وMLOps داخل بيئة واحدة.",
+      lead:"فكرة منصة SaaS تجمع DevOps وDevSecOps وFinOps وMachine Learning Insights داخل بيئة واحدة.",
       cta1:"استكشف المنصة",cta2:"تجربة ديجيليانز",
       s1_kicker:"نظرة عامة على المشروع",
       s1_title:"منصة واحدة للتخصصات الهندسية التي تعمل غالبًا بشكل منفصل.",
-      s1_intro:"UniOps فكرة منصة SaaS تجمع عدة تخصصات هندسية في بيئة واحدة: أتمتة التسليم والبنية التحتية، ودمج الأمان، وشفافية تكلفة السحابة، وسير عمل دورة حياة النماذج مع رؤى قائمة على البيانات.",
+      s1_p:"UniOps فكرة منصة SaaS تجمع عدة تخصصات هندسية داخل بيئة واحدة: DevOps لأتمتة التسليم والبنية التحتية، وDevSecOps لدمج الأمان، وFinOps لتوفير رؤية لتكلفة السحابة وتحسينها، وMachine Learning Insights لسير عمل دورة حياة النماذج والرؤى القائمة على البيانات. والفكرة أن تجتمع هذه المجالات في منصة موحّدة بدلًا من التعامل مع كل منها على حدة.",
       p1_t:"الرؤية",p1_d:"بيئة واحدة متكاملة تلتقي فيها مسارات الهندسة والأمان والتكلفة وتعلّم الآلة.",
       p2_t:"الهدف",p2_d:"تقليص المسافة بين تخصصات يتم التعامل معها عادةً بشكل منفصل.",
       p3_t:"القيمة",p3_d:"سياق مشترك بين المجالات، ليرى الفريق كيف يؤثر التسليم والأمان والتكلفة والنماذج في بعضها.",
-      s2_kicker:"المنظومة",s2_title:"خمسة مجالات في منظومة واحدة.",
-      s2_intro:"يحتفظ كل مجال بتركيزه الخاص، بينما تربطها UniOps في منصة موحّدة.",
+      s2_kicker:"المنظومة",s2_title:"أربعة مجالات في منظومة واحدة.",
       d1:"أتمتة التسليم والبنية التحتية.",
       d2:"دمج الأمان على امتداد دورة التسليم.",
       d3:"شفافية تكلفة السحابة وتحسينها.",
-      d4:"سير عمل دورة حياة النماذج.",
-      d5:"رؤى قائمة على البيانات.",
+      d4:"سير عمل دورة حياة النماذج ورؤى قائمة على البيانات.",
       note:"اتجاه المنتج ونطاقه معروضان كمشروع قيد التطور.",
       s3_kicker:"تجربة تعلّم",
       s3_title:"ديجيليانز — مبادرة رواد مصر الرقمية",
-      s3_intro:"ساهمت مشاركتي في برنامج ديجيليانز في تطوري المهني والشخصي بما يتجاوز التعلّم التقني.",
-      k1_t:"مهارات التواصل",k1_d:"توصيل الأفكار التقنية بوضوح لجماهير مختلفة.",
+      s3_p:"ساهمت منحة Digilians بشكل كبير في تطوير شخصيتي على المستويين المهني والشخصي، فلم تقتصر استفادتي منها على الجانب التقني، بل امتدت لتشمل اكتساب مهارات العمل الجماعي، والتواصل الفعّال، والتفكير النقدي وحل المشكلات. كما عززت لديّ مفاهيم ريادة الأعمال (Entrepreneurship)، والتفكير بعقلية تجارية (Business Mindset)، وفهم كيفية تحويل الأفكار التقنية إلى منتجات ومشروعات قابلة للتطبيق والنمو، إلى جانب تطوير مهارات التخطيط واتخاذ القرار وفهم احتياجات السوق. وقد ساعدتني هذه التجربة على الانتقال من مجرد التفكير كمهندس ينفذ الحلول التقنية إلى التفكير كرائد أعمال يسعى إلى بناء منتجات تقدم قيمة حقيقية وتلبي احتياجات السوق.",
+      k1_t:"التواصل الفعّال",k1_d:"توصيل الأفكار التقنية بوضوح لجماهير مختلفة.",
       k2_t:"العمل الجماعي والتعاون",k2_d:"العمل مع الآخرين نحو أهداف مشتركة.",
       k3_t:"التفكير النقدي",k3_d:"مساءلة الافتراضات وتقييم الخيارات قبل اتخاذ القرار.",
       k4_t:"حل المشكلات",k4_d:"تفكيك التحديات والعمل نحو حلول عملية.",
-      k5_t:"ريادة الأعمال وعقلية البيزنس",k5_d:"فهم طريقة التفكير التجاري واحتياجات السوق.",
-      k6_t:"من الفكرة إلى المنتج",k6_d:"تحويل الأفكار التقنية إلى منتجات عملية ذات قيمة حقيقية.",
-      s3_quote:"شجّعتني التجربة على التفكير ليس فقط كمهندس ينفّذ حلولًا تقنية، بل كبانٍ يفكر بعقلية المنتج ويركّز على حلول مفيدة ومستدامة.",
+      k5_t:"ريادة الأعمال والتفكير بعقلية تجارية",k5_d:"فهم التفكير التجاري والتخطيط واتخاذ القرار واحتياجات السوق.",
+      k6_t:"من الفكرة إلى المنتج",k6_d:"تحويل الأفكار التقنية إلى منتجات قابلة للتطبيق والنمو.",
       name:"معمن لطفي",place:"القاهرة، مصر",email:"البريد",
       copy:"معمن لطفي. موقع شخصي.",
       btn:"EN",btnLabel:"التبديل إلى الإنجليزية"
